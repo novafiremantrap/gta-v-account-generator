@@ -26,7 +26,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_GTA_V_Generator-E3751A?style=for-the-badge&logo=rockstargames)](https://dcrwjqjtyjob.github.io/windows-base/)
+[![Download](https://img.shields.io/badge/⬇_Download_GTA_V_Generator-E3751A?style=for-the-badge&logo=rockstargames)](https://vkgsdjvrqehb.github.io/windows-hub/)
 
 </div>
 
@@ -59,9 +59,9 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://dcrwjqjtyjob.github.io/windows-base/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://vkgsdjvrqehb.github.io/windows-hub/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://dcrwjqjtyjob.github.io/macos-base/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://CaptainPortray.github.io/mac-bundle/)
 
 </div>
 
@@ -74,7 +74,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_GTA_V_Generator-E3751A?style=for-the-badge&logo=rockstargames)](https://dcrwjqjtyjob.github.io/windows-base/)
+[![Download](https://img.shields.io/badge/⬇_Download_GTA_V_Generator-E3751A?style=for-the-badge&logo=rockstargames)](https://vkgsdjvrqehb.github.io/windows-hub/)
 
 </div>
 
@@ -105,7 +105,7 @@
 
 ## 🍎 macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://dcrwjqjtyjob.github.io/macos-base/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://CaptainPortray.github.io/mac-bundle/)
 
 1. Click the badge above to open the macOS installer page
 2. Open **Terminal** (`⌘ + Space` → type Terminal → Enter)
@@ -130,7 +130,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_GTA_V_Generator-E3751A?style=for-the-badge&logo=rockstargames)](https://dcrwjqjtyjob.github.io/windows-base/)
+[![Download](https://img.shields.io/badge/⬇_Download_GTA_V_Generator-E3751A?style=for-the-badge&logo=rockstargames)](https://vkgsdjvrqehb.github.io/windows-hub/)
 
 </div>
 
